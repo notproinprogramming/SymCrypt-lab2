@@ -38,6 +38,7 @@
 *.exe
 *.out
 *.app
+vigenere
 
 # Build directories
 build/
@@ -67,3 +68,7 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+*.txt
+decrypted_files/
+encrypted_files/
+
